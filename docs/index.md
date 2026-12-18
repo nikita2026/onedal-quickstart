@@ -8,3 +8,4 @@ Speed up scikit-learn, one of the most popular machine learning libraries, by ad
 - **Want to go further?** See [Learn more](learn-more.md).
 
 Every step in these docs is tested automatically on a fresh machine every day.
+Read the [oneDAL release notes](https://github.com/uxlfoundation/oneDAL/this-page-does-not-exist).
