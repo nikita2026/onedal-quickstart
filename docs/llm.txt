@@ -1,0 +1,10 @@
+# oneDAL Quickstart
+
+> Speed up scikit-learn with oneDAL (part of oneAPI) by adding two lines, from a brand-new machine, in about 5 minutes.
+
+## Docs
+
+- [Quickstart](quickstart.md): set up with `bash setup.sh`, then compare `python train.py` and `python train.py --onedal`
+- [How it works](how-it-works.md): what patch_sklearn() does, training vs. inference, why order matters, how to confirm oneDAL ran
+- [Troubleshooting](troubleshooting.md): version mismatch, no speedup, fallbacks
+- [Learn more](learn-more.md): videos and documentation

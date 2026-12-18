@@ -1,0 +1,10 @@
+site_name: oneDAL Quickstart
+site_description: Speed up scikit-learn with oneDAL, part of oneAPI, starting from a brand-new machine.
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - How it works: how-it-works.md
+  - Troubleshooting: troubleshooting.md
+  - Learn more: learn-more.md
