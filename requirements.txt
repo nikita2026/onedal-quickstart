@@ -1,0 +1,9 @@
+#With exact versions specified, the project works the same on every machine
+
+#scikit-learn has been pinned to v1.9.1 because the newest v1.10 is not yet supported by the latest Intel Extension for Scikit-learn v2026.3.0 (the extension uses oneDAL as its underlying engine
+
+scikit-learn==1.9.1
+scikit-learn-intelex==2026.3.0
+numpy==2.5.5
+scipy==1.18.1
+pytest==9.2.0
